@@ -306,14 +306,14 @@ footer { background: var(--ink-0); border-top: 1px solid var(--line); padding-bl
 }
 
 /* ---------- card hover effect ---------- */
-.stat, .svc, .crane, .bcard, .proj, .vm div, .values li, .dd-item {
+  .crane, .bcard,   .dd-item {
   transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease, background-color .28s ease;
  z-index: 3;}
 .svc .ico { transition: transform .28s ease; }
 .crane-art svg { transition: transform .35s ease, color .28s ease; }
 .crane-art img.photo { transition: opacity .3s, transform .5s ease; }
 @media (hover: hover) {
-  .stat:hover, .svc:hover, .crane:hover, .bcard:hover, .proj:hover, .vm div:hover, .values li:hover {
+    .crane:hover, .bcard:hover{
     transform: translateY(-5px);
     border-color: var(--gold-hi);
     background-color: var(--ink-3);
